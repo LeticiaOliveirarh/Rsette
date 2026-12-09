@@ -238,3 +238,24 @@ html:not(.js) .js-so{display:none}
 .item.com-simbolo{display:grid;grid-template-columns:44px 1fr;gap:0 18px;align-items:start}
 .item.com-simbolo .simbolo{width:44px;margin:.1em 0 0}
 @media (max-width:620px){.areas>li{grid-template-columns:44px 1fr}}
+
+/* ---------- Ícones de contato e redes ---------- */
+.ico{display:inline-block;flex:none;width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:3.4;stroke-linecap:round;stroke-linejoin:round;vertical-align:-5px;margin-right:10px}
+.botao .ico{width:20px;height:20px;vertical-align:-4px}
+.canal{margin:0 0 .5em}
+.canal a{display:inline-flex;align-items:center;gap:0}
+.canal .ico{vertical-align:middle}
+.via .rot .ico{width:20px;height:20px;vertical-align:-4px}
+.trilho .redes{display:flex;flex-direction:column;align-items:center;gap:2px}
+.trilho .redes a{display:flex;align-items:center;justify-content:center;width:44px;height:44px;color:var(--cacau)}
+.trilho .redes a:hover{color:var(--terra-tinta)}
+.trilho .redes .ico{width:24px;height:24px;margin:0;stroke-width:3}
+@media (max-width:999px){.trilho .redes{display:none}}
+/* ---------- Em pauta ---------- */
+.pauta>li{display:grid;grid-template-columns:minmax(130px,.3fr) 1fr;gap:8px clamp(16px,3vw,40px);padding:clamp(20px,2.4vw,30px) 0;border-top:1px solid rgba(74,46,39,.22)}
+.pauta>li:last-child{border-bottom:1px solid rgba(74,46,39,.22)}
+.pauta .fonte{font:600 .98rem/1.5 var(--sans);color:var(--terra-tinta)}
+.pauta .data{font-weight:500;color:var(--cacau)}
+.pauta a{font:400 clamp(1.35rem,2.3vw,1.9rem)/1.18 var(--serif);color:var(--cacau);text-decoration:none}
+.pauta a:hover{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.18em;color:var(--terra-tinta)}
+@media (max-width:620px){.pauta>li{grid-template-columns:1fr}}
