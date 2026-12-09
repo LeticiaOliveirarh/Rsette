@@ -259,3 +259,35 @@ html:not(.js) .js-so{display:none}
 .pauta a{font:400 clamp(1.35rem,2.3vw,1.9rem)/1.18 var(--serif);color:var(--cacau);text-decoration:none}
 .pauta a:hover{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.18em;color:var(--terra-tinta)}
 @media (max-width:620px){.pauta>li{grid-template-columns:1fr}}
+
+/* ---------- Destaque editorial ---------- */
+.destaque{display:grid;grid-template-columns:7fr 5fr;gap:clamp(32px,6vw,96px);align-items:end}
+.destaque .frase{font:400 clamp(2.2rem,4.8vw,4.4rem)/1.08 var(--serif);margin:0;max-width:18ch;color:var(--creme)}
+.destaque .assina p{font-size:clamp(1.05rem,1.4vw,1.2rem)}
+.palestras-home{border-bottom:1px solid rgba(74,46,39,.16)}
+.palestras-home .simbolo{width:72px}
+/* ---------- Linha do tempo ---------- */
+.tempo{position:relative;padding-left:clamp(26px,3vw,40px);border-left:1px solid rgba(164,83,61,.45)}
+.tempo li{position:relative;padding:0 0 clamp(26px,3.4vw,42px)}
+.tempo li:last-child{padding-bottom:0}
+.tempo li::before{content:"";position:absolute;left:calc(-1 * clamp(26px,3vw,40px) - 6px);top:.45em;width:11px;height:11px;background:var(--terra-escuro)}
+.tempo .marca-t{display:block;font:600 .95rem/1.4 var(--sans);color:var(--terra-tinta);margin-bottom:.3em}
+.tempo p{margin:.4em 0 0}
+/* ---------- Contato por público ---------- */
+.publico{padding:clamp(16px,2vw,22px) 0;border-top:1px solid rgba(247,239,234,.3)}
+.publico h3{font-size:clamp(1.4rem,2vw,1.7rem);margin-bottom:.3em}
+.publico p{margin:0 0 .5em}
+.linhas .pedir{margin-top:1em;font-size:.98rem}
+/* ---------- WhatsApp sempre à mão no celular ---------- */
+.zap-fixo{display:none}
+@media (max-width:999px){
+  .destaque{grid-template-columns:1fr}
+  .zap-fixo{display:inline-flex;align-items:center;gap:8px;position:fixed;z-index:60;right:14px;bottom:14px;background:var(--terra-escuro);color:var(--creme);padding:12px 16px;min-height:48px;font:600 .95rem/1 var(--sans);text-decoration:none;box-shadow:0 6px 18px rgba(42,25,20,.25)}
+  .zap-fixo .ico{margin:0;width:22px;height:22px}
+  .zap-fixo:hover{background:var(--cacau);color:var(--creme)}
+  .rodape{padding-bottom:96px}
+}
+/* variação das imagens: cada página não repete a mesma */
+.fecha{background:var(--creme-claro)}
+.fecha .arte{background:linear-gradient(rgba(122,52,33,.25),rgba(122,52,33,.25)),var(--terra-escuro) url(../img/padrao.webp) 0 0/420px 420px}
+.arte.mono{background:linear-gradient(rgba(122,52,33,.25),rgba(122,52,33,.25)),var(--terra-escuro) url(../img/padrao.webp) 0 0/420px 420px}

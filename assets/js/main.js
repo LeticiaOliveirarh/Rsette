@@ -40,7 +40,7 @@
   });
 
   // Entrada suave dos blocos ao rolar. Sem suporte ou com movimento reduzido, tudo aparece de uma vez.
-  var alvos = document.querySelectorAll('.areas > li, .passos li, .linhas > li, .dados > div, .pauta > li, .sec h2, .item, .curso, .arte, .fecha .texto');
+  var alvos = document.querySelectorAll('.areas > li, .passos li, .linhas > li, .dados > div, .pauta > li, .tempo li, .publico, .sec h2, .item, .curso, .arte, .fecha .texto');
   var reduz = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   if ('IntersectionObserver' in window && !reduz) {
     var obs = new IntersectionObserver(function (itens) {
