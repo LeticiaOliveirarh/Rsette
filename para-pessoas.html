@@ -23,7 +23,7 @@
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
-<link rel="preload" href="assets/fonts/cormorant-garamond.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/cormorant-400.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="assets/fonts/quicksand.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="assets/css/style.css">
 <script>document.documentElement.className+=' js'</script>
@@ -68,37 +68,41 @@
 </head>
 <body>
 <a class="pular" href="#conteudo">Ir para o conteúdo</a>
-<header class="barra"><a class="marca" href="index.html"><img src="assets/img/logo-horizontal-colorida.svg" width="230" height="67" alt="Rsette Psicologia e Desenvolvimento Humano, página inicial"></a>
-<button class="menu-botao" id="menu-botao" type="button" aria-controls="menu">Menu</button></header>
+<header class="trilho"><a class="mono" href="index.html" aria-label="Rsette, página inicial"><img src="assets/img/monograma-terracota.svg" width="46" height="48" alt=""></a>
+<button id="menu-botao" type="button" aria-controls="menu">Menu</button>
+<a class="zap-v" href="https://wa.me/5531987697708">WhatsApp</a></header>
 <div class="veu" id="veu"></div>
-<aside class="lateral" id="menu" aria-label="Menu principal">
+<aside class="painel" id="menu" aria-label="Menu principal">
 <button class="menu-fechar" id="menu-fechar" type="button">Fechar</button>
-<a class="logo" href="index.html"><img src="assets/img/logo-horizontal-creme.svg" width="240" height="70" alt="Rsette Psicologia e Desenvolvimento Humano, página inicial"></a>
+<a class="logo" href="index.html"><img src="assets/img/logo-horizontal-creme.svg" width="250" height="73" alt="Rsette Psicologia e Desenvolvimento Humano, página inicial"></a>
 <nav aria-label="Páginas"><ul><li><a href="index.html">Início</a></li><li><a href="sobre.html">Sobre a Rachel</a></li><li><a href="para-empresas.html">Para empresas</a></li><li><a href="para-pessoas.html" aria-current="page">Para pessoas</a></li><li><a href="palestras.html">Palestras</a></li><li><a href="contato.html">Contato</a></li></ul></nav>
-<div class="rodape-lateral"><p class="id">Rachel Sette</p><p>Psicóloga, CRP 04/22899</p><p>Belo Horizonte, MG</p><a class="zap" href="https://wa.me/5531987697708">Falar pelo WhatsApp</a></div>
+<div class="quem"><p class="id">Rachel Sette</p><p>Psicóloga, CRP 04/22899</p><p>Belo Horizonte, MG</p><p><a href="https://wa.me/5531987697708">WhatsApp (31) 98769-7708</a></p></div>
 </aside>
 <div class="pagina">
 <main id="conteudo">
-<section class="topo-pagina" aria-labelledby="t-pes"><img class="monograma-fundo" src="assets/img/monograma-terracota.svg" alt="" aria-hidden="true" width="600" height="621"><h1 id="t-pes">Para pessoas</h1><p class="sub">Atendimento individual a quem sofre com o trabalho ou precisa decidir o rumo da carreira.</p></section>
+<section class="topo-pagina" aria-labelledby="t-pes"><div><h1 id="t-pes">Para pessoas</h1><p class="sub">Atendimento em consultório e orientação de carreira, em Belo Horizonte.</p></div></section>
 
-<div class="metades">
-<section class="metade alt" aria-labelledby="p1"><span class="rot">Consultório, em Belo Horizonte</span><h2 id="p1">Clínica do trabalho</h2>
-<p>Psicoterapia orientada pela psicodinâmica do trabalho, realizada pela psicóloga Rachel Sette. Investiga a relação da pessoa com o seu fazer profissional, o prazer e o sofrimento no trabalho e os processos de reabilitação.</p>
-<div class="acoes"><a class="ver" href="contato.html">Pedir informações <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M2 12h18M13 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="square"/></svg></a></div></section>
-<section class="metade padrao" aria-labelledby="p2"><span class="rot">Carreira</span><h2 id="p2">Orientação e reposicionamento no mercado</h2>
-<p>Orientação e consultoria para decidir um rumo profissional. Há programas específicos para profissionais seniores e executivos.</p>
+<section class="dividido" aria-labelledby="p1" style="align-items:stretch">
+<div class="sec"><h2 id="p1">Clínica do trabalho</h2>
+<p class="lead" style="margin-top:1em">Rachel atende em consultório, em Belo Horizonte, na clínica do trabalho.</p>
+<p>Para saber como funciona o atendimento e combinar um primeiro contato, fale com ela pelo WhatsApp.</p>
+<p class="acoes"><a class="botao" href="https://wa.me/5531987697708">Falar pelo WhatsApp</a></p></div>
+<div class="arte alta" aria-hidden="true"></div>
+</section>
+<section class="sec escuro" aria-labelledby="p2"><div class="dividido igual">
+<div><h2 id="p2">Orientação de carreira e reposicionamento no mercado</h2></div>
+<div><p class="lead">Orientação e consultoria para quem precisa decidir um rumo profissional. Há programas específicos para profissionais seniores e executivos.</p>
 <ul class="simples"><li>planejamento de trajetória;</li><li>recolocação;</li><li>transição para posições sêniores;</li><li>reposicionamento no mercado;</li><li>planejamento de aposentadoria ativa.</li></ul>
-<div class="acoes"><a class="ver" href="contato.html">Pedir informações <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M2 12h18M13 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="square"/></svg></a></div></section>
-</div>
-<section class="bloco fecha padrao" aria-labelledby="t-fale"><img class="monograma-fundo" src="assets/img/monograma-creme.svg" alt="" aria-hidden="true" width="600" height="621">
-<div class="conteudo"><h2 id="t-fale">Conte o que você precisa.</h2>
+<p class="acoes"><a class="botao" href="https://wa.me/5531987697708">Falar pelo WhatsApp</a></p></div></div></section>
+<section class="fecha" aria-labelledby="t-fale"><div class="texto"><h2 id="t-fale">Conte o que você precisa.</h2>
 <p>Fale com a Rachel pelo WhatsApp ou pelo e-mail.</p>
-<p><a class="botao" href="https://wa.me/5531987697708">WhatsApp (31) 98769-7708</a></p><p class="mail"><a href="mailto:rachelfsette@gmail.com">rachelfsette@gmail.com</a></p></div></section>
+<p class="acoes" style="margin-top:28px"><a class="botao" href="https://wa.me/5531987697708">WhatsApp (31) 98769-7708</a></p><p class="mail"><a href="mailto:rachelfsette@gmail.com">rachelfsette@gmail.com</a></p></div>
+<div class="arte terra" aria-hidden="true"></div></section>
 </main>
-<div class="proxima"><a href="palestras.html"><small>Próxima página</small>Palestras <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M2 12h18M13 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="square"/></svg></a></div>
+<div class="proxima"><a href="palestras.html"><span><small>Próxima página</small>Palestras</span><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M2 12h18M13 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="square"/></svg></a></div>
 <footer class="rodape"><div class="linha">
+<div class="logo-r"><img src="assets/img/logo-horizontal-creme.svg" width="250" height="73" alt="Rsette Psicologia e Desenvolvimento Humano"></div>
 <div><p class="id">Rachel Ferreira Sette Bicalho</p><p>Psicóloga, CRP 04/22899.</p><p>Belo Horizonte, Minas Gerais.</p></div>
-<div><p class="id">Rsette Psicologia e Desenvolvimento Humano</p><p>Consultoria para empresas e atendimento para pessoas.</p></div>
 <div><p class="id">Contato</p><p><a href="https://wa.me/5531987697708">WhatsApp (31) 98769-7708</a></p><p><a href="mailto:rachelfsette@gmail.com">rachelfsette@gmail.com</a></p></div>
 </div></footer>
 </div>
