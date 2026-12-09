@@ -291,3 +291,35 @@ html:not(.js) .js-so{display:none}
 .fecha{background:var(--creme-claro)}
 .fecha .arte{background:linear-gradient(rgba(122,52,33,.25),rgba(122,52,33,.25)),var(--terra-escuro) url(../img/padrao.webp) 0 0/420px 420px}
 .arte.mono{background:linear-gradient(rgba(122,52,33,.25),rgba(122,52,33,.25)),var(--terra-escuro) url(../img/padrao.webp) 0 0/420px 420px}
+
+/* ---------- Em pauta: capas próprias por veículo ---------- */
+.capa-m{position:relative;flex:none;display:flex;flex-direction:column;justify-content:space-between;width:clamp(104px,11vw,148px);aspect-ratio:4/5;padding:12px;overflow:hidden;isolation:isolate}
+.capa-m .cv{font:500 clamp(1.05rem,1.4vw,1.35rem)/1.05 var(--serif);overflow-wrap:anywhere}
+.capa-m .ct{display:flex;align-items:center;gap:6px;font:600 .78rem/1 var(--sans)}
+.capa-m .ct .ico{width:16px;height:16px;margin:0}
+.capa-m::after{content:"";position:absolute;z-index:-1;right:-30%;bottom:-18%;width:95%;aspect-ratio:1;background:url(../img/monograma-creme.svg) center/contain no-repeat;opacity:.16}
+.capa-m.t1{background:var(--terra-escuro);color:var(--creme)}
+.capa-m.t2{background:var(--cacau);color:var(--creme)}
+.capa-m.t3{background:var(--rose);color:var(--fundo)}
+.capa-m.t3::after,.capa-m.t4::after{background-image:url(../img/monograma-terracota.svg);opacity:.14}
+.capa-m.t4{background:var(--areia);color:var(--cacau);outline:1px solid rgba(74,46,39,.18);outline-offset:-1px}
+.capa-m.t1::before,.capa-m.t2::before{content:"";position:absolute;inset:0;z-index:-2;background:url(../img/padrao.webp) 0 0/300px 300px;opacity:.35}
+.capa-m.grande{width:min(100%,380px);padding:clamp(18px,2.4vw,28px)}
+.capa-m.grande .cv{font-size:clamp(2rem,4vw,3.2rem)}
+.capa-m.grande .ct{font-size:.95rem}
+.pauta2>li{border-top:1px solid rgba(74,46,39,.22)}
+.pauta2>li:last-child{border-bottom:1px solid rgba(74,46,39,.22)}
+.pauta2 a{display:flex;gap:clamp(16px,2.4vw,32px);align-items:flex-start;padding:clamp(16px,2vw,24px) 0;text-decoration:none;color:var(--cacau)}
+.pauta2 .tx,.pauta-destaque .tx{display:flex;flex-direction:column;gap:.5em}
+.pauta2 .meta,.pauta-destaque .meta{font:600 .95rem/1.4 var(--sans);color:var(--terra-tinta)}
+.pauta2 .tt{font:400 clamp(1.3rem,2.1vw,1.75rem)/1.2 var(--serif)}
+.pauta2 a:hover .tt{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.18em}
+.pauta2 a:hover .capa-m{transform:translateY(-3px)}
+.capa-m{transition:transform .3s}
+.pauta-destaque{display:grid;grid-template-columns:minmax(220px,380px) 1fr;gap:clamp(28px,5vw,80px);align-items:center;text-decoration:none;color:var(--cacau)}
+.pauta-destaque .rotulo{font:600 .95rem/1 var(--sans);color:var(--terra-escuro)}
+.pauta-destaque .tt{font:400 clamp(2rem,4vw,3.4rem)/1.08 var(--serif);max-width:20ch}
+.pauta-destaque .ver{align-self:flex-start;margin-top:.8em}
+.pauta-destaque:hover .tt{color:var(--terra-tinta)}
+h2.ano{font-size:clamp(3rem,7vw,6rem);line-height:.95;margin-bottom:.15em}
+@media (max-width:620px){.pauta-destaque{grid-template-columns:1fr}.capa-m{width:92px}.capa-m .cv{font-size:1rem}}
