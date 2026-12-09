@@ -44,7 +44,7 @@ a:hover{color:var(--cacau)}
 
 /* ---------- Painel do menu ---------- */
 .veu{display:none}
-.painel{background:linear-gradient(rgba(42,25,20,.45),rgba(42,25,20,.45)),var(--fundo) url(../img/tinta-escura.webp) center/cover;box-shadow:12px 0 40px rgba(0,0,0,.35);color:var(--creme);padding:clamp(28px,5vw,56px) clamp(24px,4vw,56px);display:flex;flex-direction:column;gap:clamp(28px,6vh,56px)}
+.painel{background:linear-gradient(rgba(122,52,33,.42),rgba(122,52,33,.42)),var(--terra-escuro) url(../img/padrao.webp) 0 0/520px 520px;box-shadow:12px 0 40px rgba(0,0,0,.35);color:var(--creme);padding:clamp(28px,5vw,56px) clamp(24px,4vw,56px);display:flex;flex-direction:column;gap:clamp(28px,6vh,56px)}
 .painel a{color:var(--creme)}
 .painel .logo img{width:250px;height:auto}
 .painel nav ul{display:grid;gap:4px}
@@ -65,8 +65,8 @@ html:not(.js) .painel .menu-fechar{display:none}
 /* ---------- Estrutura comum ---------- */
 .sec{padding:var(--v) var(--m)}
 .sec.areia{background:var(--areia)}
-.sec.escuro{background:linear-gradient(rgba(42,25,20,.5),rgba(42,25,20,.5)),var(--fundo) url(../img/tinta-escura.webp) center/cover;color:var(--creme)}
-.sec.tinta{background:linear-gradient(rgba(247,239,234,.55),rgba(247,239,234,.55)),var(--creme) url(../img/tinta-clara.webp) center/cover}
+.sec.escuro{background:linear-gradient(rgba(122,52,33,.42),rgba(122,52,33,.42)),var(--terra-escuro) url(../img/padrao.webp) 0 0/520px 520px;color:var(--creme)}
+.sec.tinta{background:linear-gradient(rgba(247,239,234,.6),rgba(247,239,234,.6)),var(--creme) url(../img/ondas.webp) center/cover}
 .sec.terra{background:var(--terra-escuro);color:var(--creme)}
 .escuro a,.terra a{color:var(--creme)}
 .escuro a:hover,.terra a:hover{color:var(--rose)}
@@ -86,19 +86,14 @@ html:not(.js) .painel .menu-fechar{display:none}
 .escuro .ver:hover,.terra .ver:hover{color:var(--rose)}
 
 /* ---------- Capa da página inicial ---------- */
-.capa{position:relative;min-height:100svh;display:flex;align-items:flex-end;background:var(--fundo) url(../img/tinta-escura.webp) center/cover;color:var(--creme);padding:clamp(110px,16vh,180px) var(--m) clamp(48px,9vh,96px);isolation:isolate}
-.capa::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,rgba(42,25,20,.78) 0%,rgba(42,25,20,.35) 55%,rgba(42,25,20,0) 100%)}
+.capa{position:relative;min-height:100svh;display:flex;align-items:flex-end;background:linear-gradient(90deg,var(--creme) 0%,var(--creme) 30%,rgba(247,239,234,.7) 52%,rgba(247,239,234,0) 100%),var(--creme) url(../img/ondas.webp) right center/cover;color:var(--cacau);padding:clamp(110px,16vh,180px) var(--m) clamp(48px,9vh,96px)}
 .capa-in{max-width:1000px}
-.capa .quem{font:500 1.15rem/1.4 var(--serif);margin:0 0 clamp(18px,3vw,32px);color:var(--creme)}
+.capa .quem{font:500 1.15rem/1.4 var(--serif);margin:0 0 clamp(18px,3vw,32px);color:var(--terra-tinta)}
 .capa h1{max-width:14ch}
 .capa p.corpo{margin-top:clamp(22px,3vw,34px);font-size:clamp(1.08rem,1.5vw,1.25rem);max-width:46ch}
-.capa .botao{background:var(--creme);color:var(--cacau)}
-.capa .botao:hover{background:var(--rose)}
-.capa .ver:hover{color:var(--rose)}
 
 /* ---------- Topo das páginas internas ---------- */
-.topo-pagina{position:relative;min-height:62svh;display:flex;align-items:flex-end;background:var(--fundo) url(../img/tinta-escura.webp) center/cover;color:var(--creme);padding:clamp(110px,15vh,160px) var(--m) clamp(40px,7vh,76px);isolation:isolate}
-.topo-pagina::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,rgba(42,25,20,.8) 0%,rgba(42,25,20,.3) 65%,rgba(42,25,20,0) 100%)}
+.topo-pagina{position:relative;min-height:56svh;display:flex;align-items:flex-end;background:linear-gradient(rgba(122,52,33,.42),rgba(122,52,33,.42)),var(--terra-escuro) url(../img/padrao.webp) 0 0/520px 520px;color:var(--creme);padding:clamp(110px,15vh,160px) var(--m) clamp(40px,7vh,76px)}
 .topo-pagina h1{max-width:16ch}
 .topo-pagina .sub{margin:clamp(18px,2.4vw,28px) 0 0;font-size:clamp(1.08rem,1.5vw,1.25rem);max-width:52ch}
 
@@ -120,10 +115,10 @@ html:not(.js) .painel .menu-fechar{display:none}
 .escuro .passos .n{color:var(--rose)}
 
 /* ---------- Imagens de textura ---------- */
-.arte{background:var(--creme) url(../img/aneis-claro.webp) center/cover;min-height:clamp(320px,52vw,720px)}
-.arte.terra{background-image:url(../img/aneis-terra.webp)}
+.arte{background:var(--creme) url(../img/ondas.webp) center/cover;min-height:clamp(320px,52vw,720px)}
+.arte.terra{background:var(--creme) url(../img/ondas.webp) center/cover}
 .arte.alta{min-height:clamp(380px,70vh,820px)}
-.faixa-tinta{height:clamp(150px,22vw,300px);background:var(--creme) url(../img/tinta-clara.webp) center/cover}
+.faixa-tinta{height:clamp(150px,22vw,300px);background:var(--creme) url(../img/ondas.webp) center/cover}
 
 /* ---------- Dados ---------- */
 .dados>div{display:grid;grid-template-columns:minmax(120px,.34fr) 1fr;gap:6px clamp(16px,3vw,40px);padding:clamp(18px,2.2vw,26px) 0;border-top:1px solid rgba(74,46,39,.22)}
@@ -169,7 +164,7 @@ html:not(.js) .js-so{display:none}
 .guia p{margin:0 0 1.1em}
 
 /* ---------- Fecho, próxima página e rodapé ---------- */
-.fecha{padding:0;display:grid;grid-template-columns:7fr 5fr;background:var(--terra-escuro);color:var(--creme)}
+.fecha{padding:0;display:grid;grid-template-columns:7fr 5fr;background:var(--areia);color:var(--cacau)}
 .fecha .texto{padding:var(--v) var(--m)}
 .fecha h2{max-width:14ch}
 .fecha p{margin-top:1em}
@@ -216,8 +211,9 @@ html:not(.js) .js-so{display:none}
   .js .painel,.js .veu{transition:none}
 }
 .faixa-ondas{height:clamp(150px,20vw,280px);background:var(--creme) url(../img/ondas.webp) center/cover}
-.fecha a{color:var(--creme)}.fecha a:hover{color:var(--rose)}.fecha .botao{background:var(--creme);color:var(--cacau)}.fecha .botao:hover{background:var(--rose);color:var(--fundo)}
+.fecha a{color:var(--terra-tinta)}.fecha a:hover{color:var(--cacau)}.fecha .botao{background:var(--terra-escuro);color:var(--creme)}.fecha .botao:hover{background:var(--cacau);color:var(--creme)}
 .capa .quem{max-width:none}
 .grade2 .item+.item{margin-top:0}
 .via .grande{font-size:clamp(1.7rem,3.1vw,2.7rem)}
 @media (max-width:620px){.via .grande{font-size:clamp(1.5rem,7vw,2rem)}}
+.escuro .dados dt{color:var(--creme);font-weight:600}
