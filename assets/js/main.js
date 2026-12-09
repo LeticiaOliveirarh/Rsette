@@ -38,4 +38,14 @@
       if (navigator.clipboard && navigator.clipboard.writeText) { navigator.clipboard.writeText(texto).then(ok, falha); } else { falha(); }
     });
   });
+
+  // Entrada suave dos blocos ao rolar. Sem suporte ou com movimento reduzido, tudo aparece de uma vez.
+  var alvos = document.querySelectorAll('.areas > li, .passos li, .linhas > li, .dados > div, .sec h2, .item, .curso, .arte, .fecha .texto');
+  var reduz = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if ('IntersectionObserver' in window && !reduz) {
+    var obs = new IntersectionObserver(function (itens) {
+      itens.forEach(function (i) { if (i.isIntersecting) { i.target.classList.add('vis'); obs.unobserve(i.target); } });
+    }, { rootMargin: '0px 0px -8% 0px', threshold: 0.08 });
+    Array.prototype.forEach.call(alvos, function (el, n) { el.classList.add('rev'); obs.observe(el); });
+  }
 })();

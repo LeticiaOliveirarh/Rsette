@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" style="display:none">
+<symbol id="escudo" viewBox="0 0 64 64"><path d="M32 5 54 13v19c0 14-10 24-22 28C20 56 10 46 10 32V13z"/><path d="M32 14l14 5v13c0 10-7 17.500-14 21-7-3.500-14-11-14-21V19z"/><circle cx="32" cy="32" r="3.500"/></symbol>
+<symbol id="org" viewBox="0 0 64 64"><rect x="24" y="5" width="16" height="12" rx="2"/><path d="M32 17v11M12 28h40M12 28v10M32 28v10M52 28v10"/><rect x="4" y="38" width="16" height="12" rx="2"/><rect x="24" y="38" width="16" height="12" rx="2"/><rect x="44" y="38" width="16" height="12" rx="2"/></symbol>
+<symbol id="lupa" viewBox="0 0 64 64"><circle cx="28" cy="28" r="19"/><circle cx="28" cy="28" r="11"/><path d="M42 42l17 17"/></symbol>
+<symbol id="bussola" viewBox="0 0 64 64"><circle cx="32" cy="32" r="26"/><path d="M32 10l6 16 16 6-16 6-6 16-6-16-16-6 16-6z"/><circle cx="32" cy="32" r="2"/></symbol>
+<symbol id="conversa" viewBox="0 0 64 64"><path d="M6 8h28v22H18l-8 8v-8H6z"/><path d="M30 28h28v22h-4v8l-8-8H30z"/></symbol>
+<symbol id="trilha" viewBox="0 0 64 64"><path d="M6 58h12V46h12V34h12V22h12"/><circle cx="54" cy="11" r="5"/></symbol>
+<symbol id="voz" viewBox="0 0 64 64"><circle cx="14" cy="32" r="5"/><path d="M25 21a15 15 0 0 1 0 22M34 13a26 26 0 0 1 0 38M43 5a37 37 0 0 1 0 54"/></symbol>
+</svg>
