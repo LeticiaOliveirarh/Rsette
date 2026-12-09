@@ -1,51 +1,121 @@
-/* Rsette: JavaScript mínimo. Gaveta do menu no celular e botão de copiar o e-mail. */
+/* RSETTE: JavaScript mínimo.
+   1. Menu do celular.
+   2. Botão de copiar o e-mail.
+   3. Filtro por veículo na página Em pauta.
+   4. Entrada suave dos blocos ao rolar. */
 (function () {
   'use strict';
-  var botao = document.getElementById('menu-botao');
-  var gaveta = document.getElementById('menu');
-  var fechar = document.getElementById('menu-fechar');
-  var veu = document.getElementById('veu');
-  if (botao && gaveta) {
-    botao.setAttribute('aria-expanded', 'false');
-    var alternar = function (abrir) {
-      gaveta.classList.toggle('aberto', abrir);
-      if (veu) veu.classList.toggle('aberto', abrir);
-      botao.setAttribute('aria-expanded', abrir ? 'true' : 'false');
-      document.documentElement.classList.toggle('travado', abrir);
-      if (abrir && fechar) { window.setTimeout(function () { fechar.focus(); }, 60); }
-      if (!abrir) { botao.focus(); }
+  var raiz = document.documentElement;
+
+  /* 1. Menu do celular */
+  var abrir = document.getElementById('abrir-menu');
+  var painel = document.getElementById('menu');
+  var fechar = document.getElementById('fechar-menu');
+  if (abrir && painel && fechar) {
+    var anterior = null;
+    abrir.setAttribute('role', 'button');
+    var alternar = function (aberto) {
+      painel.setAttribute('data-aberto', aberto ? 'true' : 'false');
+      painel.setAttribute('aria-hidden', aberto ? 'false' : 'true');
+      abrir.setAttribute('aria-expanded', aberto ? 'true' : 'false');
+      raiz.classList.toggle('travado', aberto);
+      if (aberto) {
+        anterior = document.activeElement;
+        window.setTimeout(function () { fechar.focus(); }, 30);
+      } else if (anterior) {
+        anterior.focus();
+      }
     };
-    botao.addEventListener('click', function () { alternar(true); });
-    if (fechar) fechar.addEventListener('click', function () { alternar(false); });
-    if (veu) veu.addEventListener('click', function () { alternar(false); });
+    abrir.addEventListener('click', function (e) { e.preventDefault(); alternar(true); });
+    fechar.addEventListener('click', function () { alternar(false); });
     document.addEventListener('keydown', function (e) {
-      if (e.key === 'Escape' && gaveta.classList.contains('aberto')) { alternar(false); }
+      if (e.key === 'Escape' && painel.getAttribute('data-aberto') === 'true') { alternar(false); }
+    });
+    painel.addEventListener('keydown', function (e) {
+      if (e.key !== 'Tab') return;
+      var itens = painel.querySelectorAll('a, button');
+      var primeiro = itens[0];
+      var ultimo = itens[itens.length - 1];
+      if (e.shiftKey && document.activeElement === primeiro) { e.preventDefault(); ultimo.focus(); }
+      else if (!e.shiftKey && document.activeElement === ultimo) { e.preventDefault(); primeiro.focus(); }
     });
   }
-  var botoes = document.querySelectorAll('[data-copiar]');
-  Array.prototype.forEach.call(botoes, function (b) {
+
+  /* 2. Copiar o e-mail */
+  Array.prototype.forEach.call(document.querySelectorAll('[data-copiar]'), function (b) {
+    var original = b.textContent;
+    var aviso = document.getElementById(b.getAttribute('aria-describedby'));
     b.addEventListener('click', function () {
       var texto = b.getAttribute('data-copiar');
-      var aviso = b.nextElementSibling;
-      var original = b.getAttribute('data-rotulo') || b.textContent;
-      b.setAttribute('data-rotulo', original);
       var ok = function () {
-        b.textContent = 'E-mail copiado';
-        if (aviso) aviso.textContent = 'E-mail copiado para a área de transferência.';
-        window.setTimeout(function () { b.textContent = original; if (aviso) aviso.textContent = ''; }, 2400);
+        b.textContent = 'Copiado';
+        if (aviso) aviso.textContent = 'O e-mail foi copiado.';
+        window.setTimeout(function () { b.textContent = original; if (aviso) aviso.textContent = ''; }, 2600);
       };
-      var falha = function () { if (aviso) aviso.textContent = 'Não foi possível copiar. Selecione o endereço e copie manualmente.'; };
-      if (navigator.clipboard && navigator.clipboard.writeText) { navigator.clipboard.writeText(texto).then(ok, falha); } else { falha(); }
+      var falha = function () {
+        if (aviso) aviso.textContent = 'Não foi possível copiar. Selecione o endereço e copie.';
+      };
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(texto).then(ok, falha);
+      } else { falha(); }
     });
   });
 
-  // Entrada suave dos blocos ao rolar. Sem suporte ou com movimento reduzido, tudo aparece de uma vez.
-  var alvos = document.querySelectorAll('.areas > li, .passos li, .linhas > li, .dados > div, .pauta > li, .pauta2 > li, .pauta-destaque, .tempo li, .publico, .sec h2, .item, .curso, .arte, .fecha .texto');
+  /* 3. Filtro por veículo (Em pauta). Os veículos são lidos das próprias matérias. */
+  var arquivo = document.getElementById('arquivo');
+  var filtro = document.getElementById('filtro');
+  var seletor = document.getElementById('filtro-veiculo');
+  if (arquivo && filtro && seletor) {
+    var materias = arquivo.querySelectorAll('.materia');
+    var nomes = [];
+    Array.prototype.forEach.call(materias, function (m) {
+      var v = m.getAttribute('data-veiculo');
+      if (v && nomes.indexOf(v) === -1) nomes.push(v);
+    });
+    nomes.sort(function (a, b) { return a.localeCompare(b, 'pt-BR'); });
+
+    var botoes = [];
+    var criarBotao = function (rotulo, valor) {
+      var b = document.createElement('button');
+      b.type = 'button';
+      b.textContent = rotulo;
+      b.setAttribute('data-valor', valor);
+      b.setAttribute('aria-pressed', valor === '' ? 'true' : 'false');
+      b.addEventListener('click', function () { aplicar(valor); });
+      filtro.appendChild(b);
+      botoes.push(b);
+    };
+    criarBotao('Todos os veículos', '');
+    nomes.forEach(function (n) {
+      criarBotao(n, n);
+      var o = document.createElement('option');
+      o.value = n; o.textContent = n;
+      seletor.appendChild(o);
+    });
+    seletor.addEventListener('change', function () { aplicar(seletor.value); });
+
+    var aplicar = function (valor) {
+      Array.prototype.forEach.call(materias, function (m) {
+        m.hidden = valor !== '' && m.getAttribute('data-veiculo') !== valor;
+      });
+      Array.prototype.forEach.call(arquivo.querySelectorAll('.ano'), function (g) {
+        g.hidden = g.querySelectorAll('.materia:not([hidden])').length === 0;
+      });
+      botoes.forEach(function (b) { b.setAttribute('aria-pressed', b.getAttribute('data-valor') === valor ? 'true' : 'false'); });
+      seletor.value = valor;
+    };
+  }
+
+  /* 4. Entrada suave */
+  var alvos = document.querySelectorAll('.surge');
   var reduz = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   if ('IntersectionObserver' in window && !reduz) {
+    raiz.classList.add('anima');
     var obs = new IntersectionObserver(function (itens) {
-      itens.forEach(function (i) { if (i.isIntersecting) { i.target.classList.add('vis'); obs.unobserve(i.target); } });
-    }, { rootMargin: '0px 0px -8% 0px', threshold: 0.08 });
-    Array.prototype.forEach.call(alvos, function (el, n) { el.classList.add('rev'); obs.observe(el); });
+      itens.forEach(function (i) {
+        if (i.isIntersecting) { i.target.classList.add('visivel'); obs.unobserve(i.target); }
+      });
+    }, { rootMargin: '0px 0px -6% 0px', threshold: 0.06 });
+    Array.prototype.forEach.call(alvos, function (el) { obs.observe(el); });
   }
 })();
