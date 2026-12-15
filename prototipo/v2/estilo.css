@@ -237,3 +237,10 @@ ul,ol{list-style:none}
   .caminhos-contato section>*:not(h2){grid-column:1}
   .caminhos-contato h2{margin-bottom:8px}
 }
+
+/* Movimento: entrada suave ao rolar e ondas que se deslocam. Só com movimento permitido. */
+.mexe .surgir{opacity:0;transform:translateY(18px);transition:opacity .8s ease,transform .8s cubic-bezier(.2,.7,.2,1)}
+.mexe .surgir.visto{opacity:1;transform:none}
+.mexe .painel-marca img,.mexe .faixa img{inset:-12% 0 auto;height:124%;will-change:transform}
+.mexe .pessoas .clinico::after{background-position:0 calc(34% + var(--dy,0px)),0 0}
+@media (prefers-reduced-motion:reduce){.mexe .surgir{opacity:1;transform:none;transition:none}}
