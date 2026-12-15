@@ -23,11 +23,10 @@
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
-<link rel="preload" href="assets/fonts/cormorant-400.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="assets/fonts/quicksand.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="assets/css/style.css?v=f4b846ce">
-<script>document.documentElement.className+=' js'</script>
-<script src="assets/js/main.js?v=1a405d64" defer></script>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/rsette.css?v=1">
+<script src="assets/js/rsette.js?v=1" defer></script>
 <script type="application/ld+json">
 {
  "@context": "https://schema.org",
@@ -67,19 +66,18 @@
 }
 </script>
 </head>
-<body>
+<body class="p-empresas">
 <a class="pular" href="#conteudo">Ir para o conteúdo</a>
-<div class="pagina">
-<header class="trilho">
-<a class="marca" href="index.html" aria-label="RSETTE Psicologia e Desenvolvimento Humano, página inicial"><img src="assets/img/logo-horizontal-colorida.svg" width="176" height="42" alt="RSETTE Psicologia e Desenvolvimento Humano"></a>
-<nav aria-label="Páginas do site"><ul><li><a href="index.html">Início</a></li><li><a href="sobre.html">Sobre</a></li><li><a href="para-empresas.html" aria-current="page">Para empresas</a></li><li><a href="para-pessoas.html">Para pessoas</a></li><li><a href="palestras.html">Palestras</a></li><li><a href="em-pauta.html">Em pauta</a></li><li><a href="contato.html">Contato</a></li></ul></nav>
-<div class="pe"><a class="chamada" href="https://wa.me/5531987697708">Conversar pelo WhatsApp</a><span>Belo Horizonte, Minas Gerais</span></div>
-</header>
-<a class="topo-movel" href="index.html" aria-label="RSETTE Psicologia e Desenvolvimento Humano, página inicial"><img src="assets/img/logo-horizontal-colorida.svg" width="148" height="35" alt="RSETTE Psicologia e Desenvolvimento Humano"></a>
-<div class="conteudo">
+<aside class="lado">
+  <a class="logo" href="index.html"><img src="assets/img/logo-horizontal-colorida.svg" alt="RSETTE Psicologia e Desenvolvimento Humano"></a>
+  <nav aria-label="Menu"><a href="index.html">Início</a><a href="sobre.html">Sobre</a><a href="para-empresas.html" aria-current="page">Para empresas</a><a href="para-pessoas.html">Para pessoas</a><a href="palestras.html">Palestras</a><a href="em-pauta.html">Em pauta</a><a href="contato.html">Contato</a></nav>
+  <div class="quem"><strong>Rachel Sette</strong>Psicóloga, CRP&nbsp;04/22899<br>Belo Horizonte, Minas Gerais<br><a class="zap com-ic" href="https://wa.me/5531987697708"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3.6 20.4l1.1-4A8.6 8.6 0 1 1 8 19.5z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><path d="M9.1 8.1c.2-.5.6-.6.9-.6h.5c.2 0 .4.1.5.4l.7 1.6c.1.2 0 .5-.1.6l-.5.6c.4.9 1.2 1.7 2.1 2.1l.6-.5c.2-.2.4-.2.6-.1l1.6.7c.3.1.4.3.4.5v.5c0 .3-.1.7-.6.9-.6.3-1.7.4-3.2-.4a8 8 0 0 1-3-3c-.8-1.5-.7-2.6-.5-3.3z" fill="currentColor"/></svg>Conversar pelo WhatsApp</a></div>
+</aside>
+<div class="trilho"><a href="index.html"><img src="assets/img/monograma-terracota.svg" alt="RSETTE, página inicial"></a><button type="button" id="abrir-menu" aria-controls="menu" aria-expanded="false">Menu</button><a class="zapm" href="https://wa.me/5531987697708"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3.6 20.4l1.1-4A8.6 8.6 0 1 1 8 19.5z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><path d="M9.1 8.1c.2-.5.6-.6.9-.6h.5c.2 0 .4.1.5.4l.7 1.6c.1.2 0 .5-.1.6l-.5.6c.4.9 1.2 1.7 2.1 2.1l.6-.5c.2-.2.4-.2.6-.1l1.6.7c.3.1.4.3.4.5v.5c0 .3-.1.7-.6.9-.6.3-1.7.4-3.2-.4a8 8 0 0 1-3-3c-.8-1.5-.7-2.6-.5-3.3z" fill="currentColor"/></svg><span class="oculto">WhatsApp</span></a></div>
+<nav class="painel" id="menu" aria-label="Menu"><a href="index.html">Início</a><a href="sobre.html">Sobre</a><a href="para-empresas.html" aria-current="page">Para empresas</a><a href="para-pessoas.html">Para pessoas</a><a href="palestras.html">Palestras</a><a href="em-pauta.html">Em pauta</a><a href="contato.html">Contato</a></nav>
+<div class="miolo">
 <main id="conteudo">
 <header class="cabeca empresas-cabeca">
-<img class="ondas" src="assets/img/ondas.webp" width="1600" height="1600" alt="" aria-hidden="true" decoding="async">
 <h1>Para empresas</h1>
 <p class="sub">Saúde mental, gestão de pessoas e lideranças, com a psicologia como base.</p>
 <nav class="atalhos" aria-label="Frentes de trabalho">
@@ -89,26 +87,27 @@
 <a href="#liderancas">Lideranças e cultura</a>
 </nav>
 </header>
+<div class="foto foto-faixa" aria-hidden="true"><img src="https://images.pexels.com/photos/8134171/pexels-photo-8134171.jpeg?auto=compress&cs=tinysrgb&w=1600" alt=""></div>
 
 <section class="capitulo" id="saude-mental" aria-labelledby="t-saude">
 <h2 id="t-saude">Saúde mental e NR-1</h2>
 <div class="corpo">
-<p class="abre surge">Com a nova redação da Norma Regulamentadora 1 (NR-1), em vigor desde 26 de maio de 2026, os fatores de risco psicossociais passaram a fazer parte do Gerenciamento de Riscos Ocupacionais. O diagnóstico é conduzido pela própria Rachel, e o trabalho segue até o relatório técnico entregue à gestão.</p>
-<ol class="etapas surge">
+<p class="abre">Com a nova redação da Norma Regulamentadora 1 (NR-1), em vigor desde 26 de maio de 2026, os fatores de risco psicossociais passaram a fazer parte do Gerenciamento de Riscos Ocupacionais. O diagnóstico é conduzido pela própria Rachel, e o trabalho segue até o relatório técnico entregue à gestão.</p>
+<ol class="etapas">
 <li><h3>Diagnóstico de riscos psicossociais</h3><p>Levantamento dos fatores de estresse e de pressão no trabalho a partir da escuta dos colaboradores, com avaliações, testes e pesquisas, inclusive pesquisa de clima com aplicação, tabulação e análise dos dados.</p></li>
 <li><h3>Plano de ação</h3><p>Definido a partir dos resultados, com medidas voltadas ao estresse crônico, ao burnout e ao absenteísmo.</p></li>
 <li><h3>Prevenção</h3><p>Campanhas de conscientização sobre burnout e gestão do estresse, apoio psicológico e programas internos para lidar com os fatores de pressão do trabalho.</p></li>
 <li><h3>Relatório técnico</h3><p>Documento para a gestão com os riscos identificados, as ações realizadas e o resultado das intervenções.</p></li>
 </ol>
-<ul class="servicos surge"><li class="largo"><h3>Diagnóstico organizacional de saúde mental</h3><p>Leitura da saúde mental da organização como um todo, para orientar as decisões da gestão.</p></li></ul>
+<ul class="servicos"><li class="largo"><h3>Diagnóstico organizacional de saúde mental</h3><p>Leitura da saúde mental da organização como um todo, para orientar as decisões da gestão.</p></li></ul>
 </div>
 </section>
 
 <section class="capitulo" id="gente-e-gestao" aria-labelledby="t-gente">
 <h2 id="t-gente">Estrutura de gente e gestão</h2>
 <div class="corpo">
-<p class="abre surge">Para empresas que cresceram e precisam organizar a gestão de pessoas.</p>
-<ul class="servicos surge">
+<p class="abre">Para empresas que cresceram e precisam organizar a gestão de pessoas.</p>
+<ul class="servicos">
 <li class="largo"><h3>Programa de Estruturação de Gente e Gestão</h3><p>Programa em duas fases. A primeira faz o diagnóstico e cria a base, e a segunda consolida o que foi implantado. Inclui organograma, descrição de cargos, rotinas de pessoal, regulamento interno e código de conduta.</p></li>
 <li class="largo"><h3>Adequação à nova jornada de trabalho</h3><p>A Emenda Constitucional 141/2026 reduz a duração semanal do trabalho e prevê dois dias de repouso semanal remunerado. Rachel analisa os impactos da mudança nas escalas, nos processos e na gestão de pessoas da empresa. As questões jurídicas ficam com a assessoria jurídica da empresa.</p></li>
 <li><h3>Plano de cargos, carreiras e salários</h3><p>Organização dos cargos, das faixas salariais e dos critérios de crescimento na empresa.</p></li>
@@ -120,8 +119,8 @@
 <section class="capitulo" id="selecao" aria-labelledby="t-selecao">
 <h2 id="t-selecao">Seleção e avaliação</h2>
 <div class="corpo">
-<p class="abre surge">Recrutamento e seleção com avaliação psicológica, inclusive em processos de alta demanda.</p>
-<ul class="servicos surge">
+<p class="abre">Recrutamento e seleção com avaliação psicológica, inclusive em processos de alta demanda.</p>
+<ul class="servicos">
 <li class="largo"><h3>Etapas do processo seletivo</h3><p>Levantamento do perfil da vaga, divulgação da vaga e triagem dos currículos, entrevistas e testes, e parecer sobre cada finalista.</p></li>
 <li><h3>Avaliações psicológicas</h3><p>Realizadas pela própria Rachel, com instrumentos aprovados pelo Conselho Federal de Psicologia e devolutiva de acordo com as normas da profissão.</p></li>
 <li><h3>Avaliação de desempenho</h3><p>Estruturação de processos de avaliação que mostram as lacunas de competência e orientam o desenvolvimento das pessoas e das equipes.</p></li>
@@ -133,8 +132,8 @@
 <section class="capitulo" id="liderancas" aria-labelledby="t-liderancas">
 <h2 id="t-liderancas">Lideranças e cultura</h2>
 <div class="corpo">
-<p class="abre surge">Para a alta direção, diretorias, gestores e áreas de recursos humanos.</p>
-<ul class="servicos surge">
+<p class="abre">Para a alta direção, diretorias, gestores e áreas de recursos humanos.</p>
+<ul class="servicos">
 <li class="largo"><h3>Neurobusiness para Líderes</h3><p>Curso autoral, criado por Rachel, que aplica a neurociência à liderança. Trabalha a tomada de decisão em situações complexas, a negociação, a influência com ética, a gestão de pessoas e o comportamento de consumo.</p></li>
 <li><h3>Formação de líderes</h3><p>Programas de gestão de pessoas e de desenvolvimento de lideranças, com atenção às habilidades comportamentais e à negociação.</p></li>
 <li><h3>Mentoria e coaching executivo</h3><p>Acompanhamento individual para a alta direção e diretores que decidem sob pressão, com atenção à clareza das prioridades e à qualidade das decisões.</p></li>
@@ -148,32 +147,17 @@
 
 <section class="fecho" aria-label="Contratação">
 <div></div>
-<div class="corpo surge">
+<div class="corpo">
 <p class="serifa">Os serviços podem ser contratados como projeto pontual ou como programa completo.</p>
-<a class="chamada" href="https://wa.me/5531987697708?text=Ol%C3%A1%2C%20Rachel.%20Vim%20pelo%20site%20da%20RSETTE%20e%20gostaria%20de%20conversar%20sobre%20um%20trabalho%20para%20a%20minha%20empresa." style="align-self:flex-start">Conversar sobre a sua empresa</a>
+<a class="botao com-ic" href="https://wa.me/5531987697708?text=Ol%C3%A1%2C%20Rachel.%20Vim%20pelo%20site%20da%20RSETTE%20e%20gostaria%20de%20conversar%20sobre%20um%20trabalho%20para%20a%20minha%20empresa."><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3.6 20.4l1.1-4A8.6 8.6 0 1 1 8 19.5z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><path d="M9.1 8.1c.2-.5.6-.6.9-.6h.5c.2 0 .4.1.5.4l.7 1.6c.1.2 0 .5-.1.6l-.5.6c.4.9 1.2 1.7 2.1 2.1l.6-.5c.2-.2.4-.2.6-.1l1.6.7c.3.1.4.3.4.5v.5c0 .3-.1.7-.6.9-.6.3-1.7.4-3.2-.4a8 8 0 0 1-3-3c-.8-1.5-.7-2.6-.5-3.3z" fill="currentColor"/></svg>Conversar sobre a sua empresa</a>
 </div>
 </section>
 </main>
-<footer class="rodape" id="rodape">
-<img class="mono" src="assets/img/monograma-terracota.svg" width="64" height="66" alt="">
-<p><span class="nome">Rachel Ferreira Sette Bicalho</span><span>Psicóloga, CRP&nbsp;04/22899</span><span>Belo Horizonte, Minas Gerais</span></p>
-<p><a href="https://wa.me/5531987697708">WhatsApp (31) 98769-7708</a><a href="mailto:rachelfsette@gmail.com">rachelfsette@gmail.com</a><a href="https://www.instagram.com/rachelfsette/">Instagram @rachelfsette</a></p>
-<nav aria-label="Páginas do site, rodapé"><ul><li><a href="index.html">Início</a></li><li><a href="sobre.html">Sobre</a></li><li><a href="para-empresas.html" aria-current="page">Para empresas</a></li><li><a href="para-pessoas.html">Para pessoas</a></li><li><a href="palestras.html">Palestras</a></li><li><a href="em-pauta.html">Em pauta</a></li><li><a href="contato.html">Contato</a></li></ul></nav>
-<p class="linha-final">RSETTE Psicologia e Desenvolvimento Humano</p>
+<footer class="rodape">
+  <div><p class="nome">Rachel Ferreira Sette Bicalho</p><p>Psicóloga, CRP&nbsp;04/22899<br>Belo Horizonte, Minas Gerais</p></div>
+  <div><p><a class="com-ic" href="https://wa.me/5531987697708"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3.6 20.4l1.1-4A8.6 8.6 0 1 1 8 19.5z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><path d="M9.1 8.1c.2-.5.6-.6.9-.6h.5c.2 0 .4.1.5.4l.7 1.6c.1.2 0 .5-.1.6l-.5.6c.4.9 1.2 1.7 2.1 2.1l.6-.5c.2-.2.4-.2.6-.1l1.6.7c.3.1.4.3.4.5v.5c0 .3-.1.7-.6.9-.6.3-1.7.4-3.2-.4a8 8 0 0 1-3-3c-.8-1.5-.7-2.6-.5-3.3z" fill="currentColor"/></svg><span class="oculto">WhatsApp </span>(31) 98769-7708</a><a class="com-ic" href="mailto:rachelfsette@gmail.com"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3" y="5.5" width="18" height="13" rx="2.2" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M3.8 7.2l8.2 6 8.2-6" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/></svg><span class="oculto">E-mail </span>rachelfsette@gmail.com</a><a class="com-ic" href="https://www.instagram.com/rachelfsette/"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3" y="3" width="18" height="18" rx="5.2" fill="none" stroke="currentColor" stroke-width="1.7"/><circle cx="12" cy="12" r="4.1" fill="none" stroke="currentColor" stroke-width="1.7"/><circle cx="17.3" cy="6.7" r="1.1" fill="currentColor"/></svg><span class="oculto">Instagram </span>@rachelfsette</a></p><p class="marca">RSETTE Psicologia e Desenvolvimento Humano</p></div>
 </footer>
 </div>
-</div>
-<div class="barra">
-<a class="menu" id="abrir-menu" href="#rodape" aria-controls="menu" aria-expanded="false">Menu</a>
-<a class="whats" href="https://wa.me/5531987697708">WhatsApp</a>
-</div>
-<div class="painel" id="menu" role="dialog" aria-modal="true" aria-label="Menu" aria-hidden="true" data-aberto="false">
-<div>
-<img src="assets/img/logo-horizontal-colorida.svg" width="148" height="35" alt="">
-<button class="fechar" id="fechar-menu" type="button">Fechar</button>
-<nav aria-label="Páginas do site, menu"><ul><li><a href="index.html">Início</a></li><li><a href="sobre.html">Sobre</a></li><li><a href="para-empresas.html" aria-current="page">Para empresas</a></li><li><a href="para-pessoas.html">Para pessoas</a></li><li><a href="palestras.html">Palestras</a></li><li><a href="em-pauta.html">Em pauta</a></li><li><a href="contato.html">Contato</a></li></ul></nav>
-</div>
-<p class="contatos"><a href="https://wa.me/5531987697708">WhatsApp (31) 98769-7708</a><a href="mailto:rachelfsette@gmail.com">rachelfsette@gmail.com</a><a href="https://www.instagram.com/rachelfsette/">Instagram @rachelfsette</a></p>
-</div>
+<a class="zap-flutuante" href="https://wa.me/5531987697708" aria-label="Conversar com Rachel pelo WhatsApp"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3.6 20.4l1.1-4A8.6 8.6 0 1 1 8 19.5z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><path d="M9.1 8.1c.2-.5.6-.6.9-.6h.5c.2 0 .4.1.5.4l.7 1.6c.1.2 0 .5-.1.6l-.5.6c.4.9 1.2 1.7 2.1 2.1l.6-.5c.2-.2.4-.2.6-.1l1.6.7c.3.1.4.3.4.5v.5c0 .3-.1.7-.6.9-.6.3-1.7.4-3.2-.4a8 8 0 0 1-3-3c-.8-1.5-.7-2.6-.5-3.3z" fill="currentColor"/></svg></a>
 </body>
 </html>

@@ -23,11 +23,10 @@
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
-<link rel="preload" href="assets/fonts/cormorant-400.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="assets/fonts/quicksand.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="assets/css/style.css?v=f4b846ce">
-<script>document.documentElement.className+=' js'</script>
-<script src="assets/js/main.js?v=1a405d64" defer></script>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/rsette.css?v=1">
+<script src="assets/js/rsette.js?v=1" defer></script>
 <script type="application/ld+json">
 {
  "@context": "https://schema.org",
@@ -82,16 +81,16 @@
 }
 </script>
 </head>
-<body>
+<body class="p-sobre">
 <a class="pular" href="#conteudo">Ir para o conteúdo</a>
-<div class="pagina">
-<header class="trilho">
-<a class="marca" href="index.html" aria-label="RSETTE Psicologia e Desenvolvimento Humano, página inicial"><img src="assets/img/logo-horizontal-colorida.svg" width="176" height="42" alt="RSETTE Psicologia e Desenvolvimento Humano"></a>
-<nav aria-label="Páginas do site"><ul><li><a href="index.html">Início</a></li><li><a href="sobre.html" aria-current="page">Sobre</a></li><li><a href="para-empresas.html">Para empresas</a></li><li><a href="para-pessoas.html">Para pessoas</a></li><li><a href="palestras.html">Palestras</a></li><li><a href="em-pauta.html">Em pauta</a></li><li><a href="contato.html">Contato</a></li></ul></nav>
-<div class="pe"><a class="chamada" href="https://wa.me/5531987697708">Conversar pelo WhatsApp</a><span>Belo Horizonte, Minas Gerais</span></div>
-</header>
-<a class="topo-movel" href="index.html" aria-label="RSETTE Psicologia e Desenvolvimento Humano, página inicial"><img src="assets/img/logo-horizontal-colorida.svg" width="148" height="35" alt="RSETTE Psicologia e Desenvolvimento Humano"></a>
-<div class="conteudo">
+<aside class="lado">
+  <a class="logo" href="index.html"><img src="assets/img/logo-horizontal-colorida.svg" alt="RSETTE Psicologia e Desenvolvimento Humano"></a>
+  <nav aria-label="Menu"><a href="index.html">Início</a><a href="sobre.html" aria-current="page">Sobre</a><a href="para-empresas.html">Para empresas</a><a href="para-pessoas.html">Para pessoas</a><a href="palestras.html">Palestras</a><a href="em-pauta.html">Em pauta</a><a href="contato.html">Contato</a></nav>
+  <div class="quem"><strong>Rachel Sette</strong>Psicóloga, CRP&nbsp;04/22899<br>Belo Horizonte, Minas Gerais<br><a class="zap com-ic" href="https://wa.me/5531987697708"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3.6 20.4l1.1-4A8.6 8.6 0 1 1 8 19.5z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><path d="M9.1 8.1c.2-.5.6-.6.9-.6h.5c.2 0 .4.1.5.4l.7 1.6c.1.2 0 .5-.1.6l-.5.6c.4.9 1.2 1.7 2.1 2.1l.6-.5c.2-.2.4-.2.6-.1l1.6.7c.3.1.4.3.4.5v.5c0 .3-.1.7-.6.9-.6.3-1.7.4-3.2-.4a8 8 0 0 1-3-3c-.8-1.5-.7-2.6-.5-3.3z" fill="currentColor"/></svg>Conversar pelo WhatsApp</a></div>
+</aside>
+<div class="trilho"><a href="index.html"><img src="assets/img/monograma-terracota.svg" alt="RSETTE, página inicial"></a><button type="button" id="abrir-menu" aria-controls="menu" aria-expanded="false">Menu</button><a class="zapm" href="https://wa.me/5531987697708"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3.6 20.4l1.1-4A8.6 8.6 0 1 1 8 19.5z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><path d="M9.1 8.1c.2-.5.6-.6.9-.6h.5c.2 0 .4.1.5.4l.7 1.6c.1.2 0 .5-.1.6l-.5.6c.4.9 1.2 1.7 2.1 2.1l.6-.5c.2-.2.4-.2.6-.1l1.6.7c.3.1.4.3.4.5v.5c0 .3-.1.7-.6.9-.6.3-1.7.4-3.2-.4a8 8 0 0 1-3-3c-.8-1.5-.7-2.6-.5-3.3z" fill="currentColor"/></svg><span class="oculto">WhatsApp</span></a></div>
+<nav class="painel" id="menu" aria-label="Menu"><a href="index.html">Início</a><a href="sobre.html" aria-current="page">Sobre</a><a href="para-empresas.html">Para empresas</a><a href="para-pessoas.html">Para pessoas</a><a href="palestras.html">Palestras</a><a href="em-pauta.html">Em pauta</a><a href="contato.html">Contato</a></nav>
+<div class="miolo">
 <main id="conteudo">
 <header class="cabeca">
 <h1>Sobre a Rachel</h1>
@@ -104,10 +103,10 @@
 <p>Na RSETTE, as duas formações trabalham juntas. A psicologia orienta a escuta das pessoas, e a administração ajuda a levar o que foi ouvido para as decisões de gestão.</p>
 </div>
 </section>
-<img class="faixa-ondas sobre-faixa" src="assets/img/ondas.webp" width="1600" height="1600" alt="" aria-hidden="true" decoding="async">
+<div class="faixa" aria-hidden="true"><img src="assets/img/ondas.webp" alt=""></div>
 <section class="trajetoria" aria-labelledby="trajetoria">
-<h2 id="trajetoria" class="surge">Trajetória</h2>
-<dl class="surge">
+<h2 id="trajetoria">Trajetória</h2>
+<dl>
 <dt>Graduação</dt><dd><strong>Psicologia</strong>Registro no Conselho Regional de Psicologia de Minas Gerais, CRP&nbsp;04/22899.</dd>
 <dt>Especialização</dt><dd><strong>Desenvolvimento Humano e Ciclos de Vida</strong></dd>
 <dt>Mestrado</dt><dd><strong>Administração</strong>Pesquisa em Comportamento Organizacional e Estratégias.</dd>
@@ -117,8 +116,8 @@
 </dl>
 </section>
 <section class="atuacao" aria-labelledby="atuacao">
-<h2 id="atuacao" class="surge">Onde atua</h2>
-<ul class="surge">
+<h2 id="atuacao">Onde atua</h2>
+<ul>
 <li><a href="para-empresas.html"><span class="serifa">Empresas</span><span>Saúde mental e NR-1, estrutura de gente e gestão, seleção e avaliação, lideranças e cultura.</span></a></li>
 <li><a href="para-pessoas.html"><span class="serifa">Pessoas</span><span>Atendimento clínico em consultório e orientação de carreira.</span></a></li>
 <li><a href="palestras.html"><span class="serifa">Palestras</span><span>Temas para empresas e eventos corporativos.</span></a></li>
@@ -126,26 +125,11 @@
 </ul>
 </section>
 </main>
-<footer class="rodape" id="rodape">
-<img class="mono" src="assets/img/monograma-terracota.svg" width="64" height="66" alt="">
-<p><span class="nome">Rachel Ferreira Sette Bicalho</span><span>Psicóloga, CRP&nbsp;04/22899</span><span>Belo Horizonte, Minas Gerais</span></p>
-<p><a href="https://wa.me/5531987697708">WhatsApp (31) 98769-7708</a><a href="mailto:rachelfsette@gmail.com">rachelfsette@gmail.com</a><a href="https://www.instagram.com/rachelfsette/">Instagram @rachelfsette</a></p>
-<nav aria-label="Páginas do site, rodapé"><ul><li><a href="index.html">Início</a></li><li><a href="sobre.html" aria-current="page">Sobre</a></li><li><a href="para-empresas.html">Para empresas</a></li><li><a href="para-pessoas.html">Para pessoas</a></li><li><a href="palestras.html">Palestras</a></li><li><a href="em-pauta.html">Em pauta</a></li><li><a href="contato.html">Contato</a></li></ul></nav>
-<p class="linha-final">RSETTE Psicologia e Desenvolvimento Humano</p>
+<footer class="rodape">
+  <div><p class="nome">Rachel Ferreira Sette Bicalho</p><p>Psicóloga, CRP&nbsp;04/22899<br>Belo Horizonte, Minas Gerais</p></div>
+  <div><p><a class="com-ic" href="https://wa.me/5531987697708"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3.6 20.4l1.1-4A8.6 8.6 0 1 1 8 19.5z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><path d="M9.1 8.1c.2-.5.6-.6.9-.6h.5c.2 0 .4.1.5.4l.7 1.6c.1.2 0 .5-.1.6l-.5.6c.4.9 1.2 1.7 2.1 2.1l.6-.5c.2-.2.4-.2.6-.1l1.6.7c.3.1.4.3.4.5v.5c0 .3-.1.7-.6.9-.6.3-1.7.4-3.2-.4a8 8 0 0 1-3-3c-.8-1.5-.7-2.6-.5-3.3z" fill="currentColor"/></svg><span class="oculto">WhatsApp </span>(31) 98769-7708</a><a class="com-ic" href="mailto:rachelfsette@gmail.com"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3" y="5.5" width="18" height="13" rx="2.2" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M3.8 7.2l8.2 6 8.2-6" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/></svg><span class="oculto">E-mail </span>rachelfsette@gmail.com</a><a class="com-ic" href="https://www.instagram.com/rachelfsette/"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3" y="3" width="18" height="18" rx="5.2" fill="none" stroke="currentColor" stroke-width="1.7"/><circle cx="12" cy="12" r="4.1" fill="none" stroke="currentColor" stroke-width="1.7"/><circle cx="17.3" cy="6.7" r="1.1" fill="currentColor"/></svg><span class="oculto">Instagram </span>@rachelfsette</a></p><p class="marca">RSETTE Psicologia e Desenvolvimento Humano</p></div>
 </footer>
 </div>
-</div>
-<div class="barra">
-<a class="menu" id="abrir-menu" href="#rodape" aria-controls="menu" aria-expanded="false">Menu</a>
-<a class="whats" href="https://wa.me/5531987697708">WhatsApp</a>
-</div>
-<div class="painel" id="menu" role="dialog" aria-modal="true" aria-label="Menu" aria-hidden="true" data-aberto="false">
-<div>
-<img src="assets/img/logo-horizontal-colorida.svg" width="148" height="35" alt="">
-<button class="fechar" id="fechar-menu" type="button">Fechar</button>
-<nav aria-label="Páginas do site, menu"><ul><li><a href="index.html">Início</a></li><li><a href="sobre.html" aria-current="page">Sobre</a></li><li><a href="para-empresas.html">Para empresas</a></li><li><a href="para-pessoas.html">Para pessoas</a></li><li><a href="palestras.html">Palestras</a></li><li><a href="em-pauta.html">Em pauta</a></li><li><a href="contato.html">Contato</a></li></ul></nav>
-</div>
-<p class="contatos"><a href="https://wa.me/5531987697708">WhatsApp (31) 98769-7708</a><a href="mailto:rachelfsette@gmail.com">rachelfsette@gmail.com</a><a href="https://www.instagram.com/rachelfsette/">Instagram @rachelfsette</a></p>
-</div>
+<a class="zap-flutuante" href="https://wa.me/5531987697708" aria-label="Conversar com Rachel pelo WhatsApp"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3.6 20.4l1.1-4A8.6 8.6 0 1 1 8 19.5z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><path d="M9.1 8.1c.2-.5.6-.6.9-.6h.5c.2 0 .4.1.5.4l.7 1.6c.1.2 0 .5-.1.6l-.5.6c.4.9 1.2 1.7 2.1 2.1l.6-.5c.2-.2.4-.2.6-.1l1.6.7c.3.1.4.3.4.5v.5c0 .3-.1.7-.6.9-.6.3-1.7.4-3.2-.4a8 8 0 0 1-3-3c-.8-1.5-.7-2.6-.5-3.3z" fill="currentColor"/></svg></a>
 </body>
 </html>
