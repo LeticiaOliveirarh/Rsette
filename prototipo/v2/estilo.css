@@ -84,9 +84,9 @@ ul,ol{list-style:none}
 .faixa img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:0 38%;mix-blend-mode:multiply;opacity:.9}
 .trajetoria,.atuacao{display:grid;grid-template-columns:1fr 2.2fr;gap:56px;padding:96px 64px}
 .trajetoria h2,.atuacao h2{font-size:clamp(44px,4.4vw,68px)}
-.trajetoria dl{display:grid;grid-template-columns:170px 1fr;column-gap:40px}
+.trajetoria dl{display:grid;grid-template-columns:170px 1fr}
 .trajetoria dt,.trajetoria dd{padding:24px 0;border-top:1px solid var(--linha)}
-.trajetoria dt{font-weight:600;font-size:16px;padding-top:31px}
+.trajetoria dt{font-weight:600;font-size:16px;padding-top:31px;padding-right:24px}
 .trajetoria dd strong{display:block;font-family:"Newsreader",serif;font-weight:400;font-size:28px;line-height:1.2;margin-bottom:6px}
 .atuacao{border-top:1px solid var(--linha)}
 .atuacao li a{display:grid;grid-template-columns:1fr 1.5fr;gap:40px;align-items:baseline;text-decoration:none;padding:26px 0;border-top:1px solid var(--linha)}
@@ -122,6 +122,7 @@ ul,ol{list-style:none}
 .pessoas .temas li{font-family:"Newsreader",serif;font-size:26px;padding:14px 0;border-top:1px solid var(--linha)}
 .pessoas .temas li:last-child{border-bottom:1px solid var(--linha)}
 .pessoas .botao{margin-top:36px}
+.pessoas .clinico::after{content:"";flex:1;min-height:240px;margin-top:64px;background:url(../../assets/img/ondas.webp) 0 34%/cover,var(--terracota);background-blend-mode:multiply}
 
 /* Palestras */
 .tema{display:grid;grid-template-columns:1.25fr 1fr;gap:56px;align-items:baseline;padding:40px 64px;border-bottom:1px solid var(--linha)}
@@ -149,7 +150,7 @@ ul,ol{list-style:none}
 .materia .fonte{font-size:15px}
 
 /* Contato */
-.contato{display:grid;grid-template-columns:1.35fr 1fr;min-height:100vh}
+.contato{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);min-height:100vh}
 .contato .principal{padding:120px 64px 96px}
 .contato h1{font-family:"Newsreader",serif;font-weight:400;line-height:1;font-size:clamp(60px,6.6vw,104px);margin-bottom:48px}
 .meios p{padding:20px 0;border-top:1px solid var(--linha);display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 20px}
@@ -160,11 +161,13 @@ ul,ol{list-style:none}
 .copiar{font:inherit;font-size:15px;font-weight:600;background:none;border:1px solid rgba(74,46,39,.4);border-radius:999px;padding:5px 14px;color:var(--cacau);cursor:pointer}
 .copiar:hover{border-color:var(--terracota);color:var(--terracota)}
 .aviso{font-size:15px}
-.caminhos-contato{margin-top:72px;display:grid;grid-template-columns:repeat(3,1fr);gap:36px}
+.caminhos-contato{margin-top:72px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:36px}
 .caminhos-contato h2{font-size:38px;margin-bottom:10px}
 .caminhos-contato p{font-size:17px}
+.caminhos-contato a.botao{background:none;color:var(--cacau);padding:0;border-radius:0;font-size:17px;margin-top:14px;text-decoration:underline;text-decoration-color:var(--terracota);text-decoration-thickness:2px;text-underline-offset:6px}
+.caminhos-contato a.botao:hover{color:var(--terracota);background:none}
 .contato .padrao{background:var(--terracota);position:relative;overflow:hidden}
-.contato .padrao img{position:sticky;top:0;width:100%;height:100vh;object-fit:cover;mix-blend-mode:multiply;opacity:.85;display:block}
+.contato .padrao img{position:sticky;top:0;width:100%;height:100vh;object-fit:cover;display:block}
 @media (max-width:900px){
   :root{--lado:0px}
   .lado{display:none}
@@ -214,6 +217,7 @@ ul,ol{list-style:none}
   .pessoas .bloco{padding:52px 22px 60px}
   .pessoas .bloco+.bloco{border-left:0;border-top:1px solid var(--linha)}
   .pessoas h2{font-size:44px}
+  .pessoas .clinico::after{display:none}
   .tema{grid-template-columns:1fr;gap:12px;padding:32px 22px}
   .tema h2{font-size:34px}
   .pauta-texto{padding:0 22px 36px}
