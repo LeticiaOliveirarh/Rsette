@@ -154,7 +154,7 @@ ul,ol{list-style:none}
 .contato .principal{padding:120px 64px 96px}
 .contato h1{font-family:"Newsreader",serif;font-weight:400;line-height:1;font-size:clamp(60px,6.6vw,104px);margin-bottom:48px}
 .meios p{padding:20px 0;border-top:1px solid var(--linha);display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 20px}
-.meios p:last-child{border-bottom:1px solid var(--linha)}
+
 .meios .rotulo{font-weight:600;font-size:16px;width:110px}
 .meios a.serifa{font-size:clamp(28px,2.6vw,38px);text-decoration:none}
 .meios a.serifa:hover{color:var(--terracota)}
