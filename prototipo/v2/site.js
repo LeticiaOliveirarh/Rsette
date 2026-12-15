@@ -36,7 +36,7 @@
     el.style.transitionDelay=Math.min(irmaos,4)*70+'ms';
     el.classList.add('surgir');ob.observe(el);
   });
-  var ondas=document.querySelectorAll('.painel-marca img,.faixa img'),clin=document.querySelector('.pessoas .clinico');
+  var ondas=document.querySelectorAll('.painel-marca img,.faixa img,.foto img'),clin=document.querySelector('.pessoas .clinico');
   var pedido=false;
   function mexe(){pedido=false;var h=window.innerHeight;
     Array.prototype.forEach.call(ondas,function(i){var r=i.parentNode.getBoundingClientRect();if(r.bottom<0||r.top>h)return;var f=(r.top+r.height/2-h/2)/h;i.style.transform='translate3d(0,'+(f*-9).toFixed(2)+'%,0)';});
