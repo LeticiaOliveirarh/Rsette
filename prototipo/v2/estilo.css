@@ -150,7 +150,7 @@ ul,ol{list-style:none}
 .materia .fonte{font-size:15px}
 
 /* Contato */
-.contato{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);min-height:100vh}
+.contato{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr);min-height:100vh}
 .contato .principal{padding:120px 64px 96px}
 .contato h1{font-family:"Newsreader",serif;font-weight:400;line-height:1;font-size:clamp(60px,6.6vw,104px);margin-bottom:48px}
 .meios p{padding:20px 0;border-top:1px solid var(--linha);display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 20px}
@@ -161,8 +161,12 @@ ul,ol{list-style:none}
 .copiar{font:inherit;font-size:15px;font-weight:600;background:none;border:1px solid rgba(74,46,39,.4);border-radius:999px;padding:5px 14px;color:var(--cacau);cursor:pointer}
 .copiar:hover{border-color:var(--terracota);color:var(--terracota)}
 .aviso{font-size:15px}
-.caminhos-contato{margin-top:72px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:36px}
-.caminhos-contato h2{font-size:38px;margin-bottom:10px}
+.caminhos-contato{margin-top:80px}
+.caminhos-contato section{display:grid;grid-template-columns:200px 1fr;column-gap:32px;padding:26px 0;border-top:1px solid var(--linha)}
+.caminhos-contato section:last-child{border-bottom:1px solid var(--linha)}
+.caminhos-contato section>*:not(h2){grid-column:2}
+.caminhos-contato h2{grid-row:span 2}
+.caminhos-contato h2{font-size:36px}
 .caminhos-contato p{font-size:17px}
 .caminhos-contato a.botao{background:none;color:var(--cacau);padding:0;border-radius:0;font-size:17px;margin-top:14px;text-decoration:underline;text-decoration-color:var(--terracota);text-decoration-thickness:2px;text-underline-offset:6px}
 .caminhos-contato a.botao:hover{color:var(--terracota);background:none}
@@ -228,5 +232,8 @@ ul,ol{list-style:none}
   .contato .padrao{height:30vh;order:1}
   .contato .padrao img{position:absolute;height:100%}
   .meios .rotulo{width:auto;flex-basis:100%}
-  .caminhos-contato{grid-template-columns:1fr;margin-top:48px;gap:32px}
+  .caminhos-contato{margin-top:48px}
+  .caminhos-contato section{grid-template-columns:1fr}
+  .caminhos-contato section>*:not(h2){grid-column:1}
+  .caminhos-contato h2{margin-bottom:8px}
 }
