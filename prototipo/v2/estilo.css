@@ -261,3 +261,10 @@ ul,ol{list-style:none}
   .com-foto .foto{min-height:44vh}
   .foto-faixa{height:36vh;min-height:220px}
 }
+
+/* Símbolos ao lado dos contatos */
+.com-ic{display:inline-flex;align-items:center;gap:.45em}
+.ic{width:1.15em;height:1.15em;flex:none}
+.rodape .com-ic{display:flex;margin-top:6px}
+.contato .com-ic .ic{width:.8em;height:.8em}
+.zapm .ic{width:22px;height:22px;transform:rotate(180deg)}
