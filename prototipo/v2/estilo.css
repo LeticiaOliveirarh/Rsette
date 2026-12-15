@@ -273,3 +273,10 @@ ul,ol{list-style:none}
 .contato .caminhos-contato a.com-ic{display:inline-flex;gap:.45em}
 .contato .caminhos-contato a.com-ic .ic{width:1.1em;height:1.1em}
 .foto-faixa img{filter:grayscale(1) contrast(.8) brightness(1.5)}
+/* WhatsApp flutuante */
+.zap-flutuante{position:fixed;right:24px;bottom:24px;z-index:20;width:58px;height:58px;border-radius:50%;background:var(--terracota);color:var(--creme);display:flex;align-items:center;justify-content:center;box-shadow:0 0 0 2px var(--creme),0 6px 18px rgba(74,46,39,.22);transition:transform .25s ease,background .25s ease}
+.zap-flutuante .ic{width:28px;height:28px}
+.zap-flutuante:hover,.zap-flutuante:focus-visible{transform:scale(1.07);background:#a85d48}
+.zap-flutuante:focus-visible{outline:2px solid var(--cacau);outline-offset:4px}
+@media (max-width:900px){.zap-flutuante{right:16px;bottom:16px;width:54px;height:54px}.trilho .zapm{display:none}}
+@media (prefers-reduced-motion:reduce){.zap-flutuante{transition:none}}
