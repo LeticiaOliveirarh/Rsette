@@ -268,3 +268,4 @@ ul,ol{list-style:none}
 .rodape .com-ic{display:flex;margin-top:6px}
 .contato .com-ic .ic{width:.8em;height:.8em}
 .zapm .ic{width:22px;height:22px;transform:rotate(180deg)}
+.lado .zap.com-ic,.botao.com-ic{display:inline-flex}
