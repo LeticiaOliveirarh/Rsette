@@ -8,17 +8,17 @@ body{font-family:"Instrument Sans",sans-serif;background:var(--creme);color:var(
 .serifa{font-family:"Newsreader",serif;font-weight:400}
 header h1{font-size:56px;line-height:1.05;margin-bottom:12px}
 header p{max-width:40em}
-.op{margin-top:64px}
+.op{margin-top:56px;min-height:calc(100vh - 40px);padding-top:16px}
 .op h2{font-size:32px}
 .onde{margin:4px 0 18px}
-.par{display:grid;grid-template-columns:2fr 1fr;gap:24px;align-items:end}
+.par{display:grid;grid-template-columns:1.5fr 1fr;max-width:1240px;gap:24px;align-items:end}
 figure{margin:0}
 figure img{display:block;width:100%;aspect-ratio:3/2;object-fit:cover}
 figcaption{font-size:15px;margin-top:8px}
 .tratada{position:relative}
 .tratada .moldura{position:relative}
-.tratada img{filter:grayscale(1) contrast(1.06) brightness(1.04)}
-.tratada::after{content:"";position:absolute;left:0;right:0;top:0;aspect-ratio:3/2;background:var(--terracota);mix-blend-mode:color;pointer-events:none}
+.tratada img{filter:grayscale(1) contrast(.86) brightness(1.16)}
+.tratada::after{content:"";position:absolute;left:0;right:0;top:0;aspect-ratio:3/2;background:var(--terracota);mix-blend-mode:color;opacity:.78;pointer-events:none}
 @media (max-width:800px){body{padding:32px 22px}.par{grid-template-columns:1fr}header h1{font-size:40px}}
 </style></head><body>
 <header><h1 class="serifa">Opções de fotos</h1>
